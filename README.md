@@ -20,7 +20,7 @@ The Random Picture Viewer is a simple Python script that randomly selects an ima
    Ensure you have Python 3.6 or higher installed on your system.
 
 3. **Prepare your images**:
-   - Create a folder named `Cats` on your desktop at: `C:\Users\kasutaja\Desktop\Cats`
+   - Create a folder named `Cats` on your desktop at: `C:\Users\username\Desktop\Cats`
    - Add your favorite images in JPG, JPEG, PNG, or GIF format to this folder.
    - **Note**: You can change the folder path by editing line 8 in `src/randompicture.py`
 
